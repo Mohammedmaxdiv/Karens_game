@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KARINS</string>
+    <string name="title_activity_main">KARINS</string>
+    <string name="package_name">com.karins.game</string>
+    <string name="custom_url_scheme">com.karins.game</string>
+</resources>

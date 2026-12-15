@@ -1,0 +1,12 @@
+{
+	"appId": "com.karins.game",
+	"appName": "KARINS",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": true
+	},
+	"server": {
+		"androidScheme": "http",
+		"cleartext": true
+	}
+}

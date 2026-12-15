@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', serif;
+    --font-sans: 'Tajawal', system-ui, -apple-system, sans-serif;
+    --gold-primary: #d4af37;
+    --gold-bright: #f5d77f;
+    --gold-deep: #9c7a1c;
+    --ink-white: #ffffff;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #05070d;
+    color: var(--ink-white);
+  }
+}
+
+.font-display-karins {
+  font-family: var(--font-display);
+}
+
+.karins-title-glow {
+  background: linear-gradient(180deg, #fff6d6 0%, #f3d06b 45%, #c59624 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 18px rgba(212, 175, 55, 0.42))
+    drop-shadow(0 0 42px rgba(212, 175, 55, 0.2));
+}
